@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    height: 100vh;
+}
+
+
+input{
+    width: 100%;
+}
+
+
+button{
+    padding: 10px;
+    margin: 20px;
+    font-weight: 600;
+    color: white;
+    background: green;
+    border: none;
+    cursor: pointer;
+}
+
+.delbtn{
+    color: green;
+    border: 1px solid green;
+    background: transparent;
+}
